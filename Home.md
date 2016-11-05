@@ -12,4 +12,5 @@ Here are the TODO's:
 
 [] Wrap some of our longer lines, if possible
 
-
+[] I've added some logic to deal with raw JSON, but I'm re-thinking it. Of course, being able to drop down into
+raw JSON would allow the author to have a true array of pairs, instead of those getting automatically merged into a single object.
