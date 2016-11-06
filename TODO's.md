@@ -5,6 +5,7 @@ Here are the TODO's:
 [] Deal with arrays of pairs (so they wrap with braces instead of brackets)
 
 [] Except: what if we truly do want an array of pairs? how do we keep that from being blended into a single object?
+    [] The answer: go back to making blank lines meaningful as a grouping indicator. If the pairs are separated by blank lines, then they will not be merged but will stay as separate children of the array.
 
 [] Deal with arrays with only one child, as we pop them, do we need to collapse them down to the single value of the child?
 
